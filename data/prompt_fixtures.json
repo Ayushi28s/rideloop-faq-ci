@@ -6,5 +6,5 @@
   {"id": "F5", "question": "Where can I ride the scooters?", "expected_topic": "service_area"},
   {"id": "F6", "question": "How do I cancel a reservation?", "expected_topic": "cancellation"},
   {"id": "F7", "question": "Can my 16 year old ride with me?", "expected_topic": "age_limit"},
-  {"id": "F8", "question": "Is there a charge if I cancel after 5 minutes?", "expected_topic": "pricing"}
+  {"id": "F8", "question": "Is there a charge if I cancel after 5 minutes?", "expected_topic": "cancellation"}
 ]
