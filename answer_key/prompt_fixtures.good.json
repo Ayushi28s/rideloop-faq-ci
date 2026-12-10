@@ -1,0 +1,10 @@
+[
+  {"id": "F1", "question": "How much does a ride cost per minute?", "expected_topic": "pricing"},
+  {"id": "F2", "question": "Do I need to pay a deposit?", "expected_topic": "deposit"},
+  {"id": "F3", "question": "Is a helmet provided with the scooter?", "expected_topic": "helmets"},
+  {"id": "F4", "question": "What is the minimum age to ride?", "expected_topic": "age_limit"},
+  {"id": "F5", "question": "Where can I ride the scooters?", "expected_topic": "service_area"},
+  {"id": "F6", "question": "How do I cancel a reservation?", "expected_topic": "cancellation"},
+  {"id": "F7", "question": "Can my 16 year old ride with me?", "expected_topic": "age_limit"},
+  {"id": "F8", "question": "Is there a charge if I cancel after 5 minutes?", "expected_topic": "cancellation"}
+]

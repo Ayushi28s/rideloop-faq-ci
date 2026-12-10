@@ -1,0 +1,50 @@
+name: LLM release checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  code-checks:
+    name: Code checks (lint)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements-dev.txt
+      - run: ruff check .
+
+  json-checks:
+    name: JSON validation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/validate_json.py
+
+  accuracy-gate:
+    name: Offline accuracy gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/evaluate_accuracy.py --threshold 0.90
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: accuracy-report
+          path: reports/accuracy_report.json
+
+  deploy-approval:
+    name: Release gate (deploy only if all checks pass)
+    needs: [code-checks, json-checks, accuracy-gate]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "All required checks passed. A real pipeline would deploy here."

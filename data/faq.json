@@ -1,0 +1,14 @@
+[
+  {"topic": "pricing", "keywords": ["price", "cost", "per minute", "how much", "unlock fee"],
+   "answer": "A ride costs a $1.00 unlock fee plus $0.30 per minute."},
+  {"topic": "deposit", "keywords": ["deposit", "hold on my card", "pre-authorization"],
+   "answer": "RideLoop places a $10 refundable hold on your card when you start a ride. It is released within 3 business days."},
+  {"topic": "helmets", "keywords": ["helmet", "head protection"],
+   "answer": "Helmets are not provided on scooters. Please bring your own, and wear it on every ride."},
+  {"topic": "age_limit", "keywords": ["minimum age", "age", "years old", "year old", "too young"],
+   "answer": "Riders must be at least 18 years old. One rider per scooter."},
+  {"topic": "service_area", "keywords": ["where can i ride", "service area", "zone", "boundary", "leave the area"],
+   "answer": "Scooters can be ridden and parked inside the zone shown on the app map. Parking outside the zone adds a $5 fee."},
+  {"topic": "cancellation", "keywords": ["cancel", "cancellation", "reservation", "change my mind"],
+   "answer": "Reservations can be cancelled free of charge within 5 minutes. After 5 minutes, the unlock fee applies."}
+]
